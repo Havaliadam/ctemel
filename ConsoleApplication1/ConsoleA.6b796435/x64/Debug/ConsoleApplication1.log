@@ -1,0 +1,4 @@
+﻿  ConsoleApplication1.cpp
+C:\Users\Ayhan çelik\Desktop\c++\ConsoleApplication1\ConsoleApplication1.cpp(15,11): warning C4305: 'başlatılıyor': 'int' iken 'char' olarak kesildi
+C:\Users\Ayhan çelik\Desktop\c++\ConsoleApplication1\ConsoleApplication1.cpp(15,13): warning C4309: 'başlatılıyor': sabit değer kesildi
+  ConsoleApplication1.vcxproj -> C:\Users\Ayhan çelik\Desktop\c++\ConsoleApplication1\x64\Debug\ConsoleApplication1.exe

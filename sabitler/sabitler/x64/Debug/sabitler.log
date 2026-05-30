@@ -1,0 +1,9 @@
+﻿  sabitler.cpp
+C:\Users\Ayhan çelik\Desktop\c++\sabitler\sabitler.cpp(19,16): error C2374: 'pi': yeniden tanımlama; birden fazla başlatma
+      C:\Users\Ayhan çelik\Desktop\c++\sabitler\sabitler.cpp(16,16):
+      'pi' bildirimine bakın
+  
+C:\Users\Ayhan çelik\Desktop\c++\sabitler\sabitler.cpp(19,16): error C2086: 'const double pi': yeniden tanımlama
+      C:\Users\Ayhan çelik\Desktop\c++\sabitler\sabitler.cpp(16,16):
+      'pi' bildirimine bakın
+  

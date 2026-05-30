@@ -1,0 +1,6 @@
+﻿Derleme şu saatte başlatıldı: 17:50...
+1>------ Derleme başladı: Proje: giriscikis, Yapılandırma: Debug x64 ------
+1>giriscikis.cpp
+1>giriscikis.vcxproj -> C:\Users\Ayhan çelik\Desktop\c++\giriscikis\x64\Debug\giriscikis.exe
+========== Derleme: 1 başarılı, 0 başarısız, 0 güncel, 0 atlandı ==========
+========== Derleme şu saatte tamamlandı: 17:50 ve 00,934 saniye sürdü ==========

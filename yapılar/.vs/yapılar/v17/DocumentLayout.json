@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Ayhan \u00E7elik\\Desktop\\c\u002B\u002B\\yap\u0131lar\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{DB33867B-3F84-41B6-90B8-9810421C2995}|yap\u0131lar.vcxproj|C:\\Users\\Ayhan \u00E7elik\\Desktop\\c\u002B\u002B\\yap\u0131lar\\yap\u0131lar.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{DB33867B-3F84-41B6-90B8-9810421C2995}|yap\u0131lar.vcxproj|solutionrelative:yap\u0131lar.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "yap\u0131lar.cpp",
+              "DocumentMoniker": "C:\\Users\\Ayhan \u00E7elik\\Desktop\\c\u002B\u002B\\yap\u0131lar\\yap\u0131lar.cpp",
+              "RelativeDocumentMoniker": "yap\u0131lar.cpp",
+              "ToolTip": "C:\\Users\\Ayhan \u00E7elik\\Desktop\\c\u002B\u002B\\yap\u0131lar\\yap\u0131lar.cpp",
+              "RelativeToolTip": "yap\u0131lar.cpp",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAwwAwAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-06-11T18:55:00.463Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Ayhan \u00E7elik\\Desktop\\c\u002B\u002B\\dongu2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{1AB4ED78-B836-40F9-B741-75860717CEBF}|dongu2.vcxproj|C:\\Users\\Ayhan \u00E7elik\\Desktop\\c\u002B\u002B\\dongu2\\dongu2.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{1AB4ED78-B836-40F9-B741-75860717CEBF}|dongu2.vcxproj|solutionrelative:dongu2.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "dongu2.cpp",
+              "DocumentMoniker": "C:\\Users\\Ayhan \u00E7elik\\Desktop\\c\u002B\u002B\\dongu2\\dongu2.cpp",
+              "RelativeDocumentMoniker": "dongu2.cpp",
+              "ToolTip": "C:\\Users\\Ayhan \u00E7elik\\Desktop\\c\u002B\u002B\\dongu2\\dongu2.cpp*",
+              "RelativeToolTip": "dongu2.cpp*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-06-07T19:17:11.232Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

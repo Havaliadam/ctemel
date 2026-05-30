@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Ayhan \u00E7elik\\Desktop\\c\u002B\u002B\\fnk1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{BBF14746-73D7-4D18-BB12-8AE9FC7B2AB0}|fnk1.vcxproj|C:\\Users\\Ayhan \u00E7elik\\Desktop\\c\u002B\u002B\\fnk1\\fnk1.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{BBF14746-73D7-4D18-BB12-8AE9FC7B2AB0}|fnk1.vcxproj|solutionrelative:fnk1.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "fnk1.cpp",
+              "DocumentMoniker": "C:\\Users\\Ayhan \u00E7elik\\Desktop\\c\u002B\u002B\\fnk1\\fnk1.cpp",
+              "RelativeDocumentMoniker": "fnk1.cpp",
+              "ToolTip": "C:\\Users\\Ayhan \u00E7elik\\Desktop\\c\u002B\u002B\\fnk1\\fnk1.cpp",
+              "RelativeToolTip": "fnk1.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAiwA8AAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-06-08T11:23:30.825Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

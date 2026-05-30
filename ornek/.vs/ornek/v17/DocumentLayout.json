@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Ayhan \u00E7elik\\Desktop\\c\u002B\u002B\\ornek\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{79D6B1F9-9A7F-4383-AB1A-7053E1633E2F}|ornek.vcxproj|C:\\Users\\Ayhan \u00E7elik\\Desktop\\c\u002B\u002B\\ornek\\ornek.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{79D6B1F9-9A7F-4383-AB1A-7053E1633E2F}|ornek.vcxproj|solutionrelative:ornek.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ornek.cpp",
+              "DocumentMoniker": "C:\\Users\\Ayhan \u00E7elik\\Desktop\\c\u002B\u002B\\ornek\\ornek.cpp",
+              "RelativeDocumentMoniker": "ornek.cpp",
+              "ToolTip": "C:\\Users\\Ayhan \u00E7elik\\Desktop\\c\u002B\u002B\\ornek\\ornek.cpp",
+              "RelativeToolTip": "ornek.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-06-07T18:58:49.363Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

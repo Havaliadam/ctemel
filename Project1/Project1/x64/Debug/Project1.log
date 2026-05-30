@@ -1,0 +1,6 @@
+﻿  FileName.cpp
+C:\Users\Ayhan çelik\Desktop\c++\Project1\FileName.cpp(2,7): error C2039: 'cout': bir 'std' üyesi değil
+      C:\Users\Ayhan çelik\Desktop\c++\Project1\predefined C++ types (compiler internal)(357,11):
+      'std' bildirimine bakın
+  
+C:\Users\Ayhan çelik\Desktop\c++\Project1\FileName.cpp(2,7): error C2065: 'cout': bildirimi yapılmamış tanımlayıcı
